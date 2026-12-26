@@ -21,7 +21,7 @@ If you are developing a production application, we recommend using TypeScript wi
 
 React app: Browse Pokémon, check type matchups, build a team of six, compare stats and play a "Whos a Pokemon" quiz.
 
-Live URL: 
+Live URL: https://mai-pokedex.vercel.app
 
 ## CMD bashes
 
@@ -125,5 +125,5 @@ Line 1 - 25 and 31 - 33; Session 52, slides 12 - 14, 22 - 23
 - PokéAPI: Pokémon data and artwork - https://pokeapi.co
 - Vite: React starter template - https://vite.dev
 - React Router: page routing - https://reactrouter.com
-- Tailwind CSS: styling - https://tailwindcss.com
+- Tailwind CSS: styling (simple design with Pokemon theme colour) - https://tailwindcss.com
 
